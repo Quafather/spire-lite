@@ -1,0 +1,27 @@
+# Python and editors
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local client configuration, logs and captures
+.env
+.env.*
+.codex/
+.mcp.json
+config.properties
+*.log
+captures/
+
+# Keep game files, mods and saves out of the repository
+*.jar
+*.autosave
+*.backUp
+saves/
+preferences/

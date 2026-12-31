@@ -18,12 +18,13 @@ def tool(name, desc, param=None):
 
 
 TOOLS = [
-    tool("state", "杀戮尖塔1。首次/恢复时读当前决策。p手牌/费用，同牌并列编号，@需目标 !不可用 M效果数 耗消耗。编号从1起。"),
+    tool("state", "杀戮尖塔1。首次/恢复时读当前决策。p手牌/费用，同牌并列编号，@需目标 !不可用 M效果数 耗消耗。编号从1起。"
+         "选牌奖励附压缩卡面(攻N 防N 抽N →怒 →静 耗)。"),
     tool("act", "批量执行并等到下一决策，返回新状态，省略未变的楼层、物品等。"
          "例 p1@2 p3 end（批内手牌用初始编号，敌人按当时存活顺序，击杀或抽牌后宜分批）。"
          "c2选项，use1@2药，discard1弃药，drop1,3或keep2选手牌，proceed/skip/confirm/cancel。"
          "菜单 continue 或 start IRONCLAD|SILENT|DEFECT|WATCHER [进阶] [种子]。save存档退出。", "steps"),
-    tool("detail", "按需查 deck、piles、map、screen、ids、card Bash（可用手牌p1或奖励c1）、relic Burning Blood、more续页。多项用逗号。", "query"),
+    tool("detail", "按需查 deck、piles、map、screen、ids、card p1、card hand(整手压缩卡面)、card c1、relic Burning Blood、more续页。多项用逗号，卡面已压缩。", "query"),
 ]
 
 
@@ -217,8 +218,32 @@ class Bridge:
                   "can_proceed", "can_cancel", "proceed_button", "cancel_button")
         return {**g, **{k: s[k] for k in fields if k in s}}
 
+    def enrich(self, g):
+        """CARD_REWARD 画面补上压缩卡面，省去额外一次 detail card 调用。"""
+        if g.get("screen_type") != "CARD_REWARD":
+            return g
+        cards = (g.get("screen_state") or {}).get("cards") or []
+        ids = list(dict.fromkeys(c.get("id") for c in cards if c.get("id")))
+        if not ids:
+            return g
+        try:
+            infos = {x.get("id"): x for x in self.mod.call("get_card_info", card_ids=ids).get("cards", [])}
+        except Exception:
+            return g
+        out = []
+        for c in cards:
+            d = infos.get(c.get("id"))
+            if not d:
+                out.append(c)
+                continue
+            if str(c.get("name", "")).endswith("+") and d.get("upgraded"):
+                d = {**d, **d["upgraded"]}
+            s = compact.describe(d)
+            out.append(dict(c, short=s) if s else c)
+        return {**g, "screen_state": {**g["screen_state"], "cards": out}}
+
     def show(self, g, full=False):
-        text = compact.render(g, None if full else self.last)
+        text = compact.render(self.enrich(g), None if full else self.last)
         self.last = g
         return text
 
@@ -266,9 +291,16 @@ class Bridge:
         if key == "more":
             return self.rest or "没有续页"
         if key in ("card", "relic"):
+            limit = 8
+            if key == "card" and value.strip() == "hand":
+                hand = (self.last or {}).get("combat_state", {}).get("hand", [])
+                if not hand:
+                    raise ValueError("当前没有手牌")
+                value = ",".join(f"p{i}" for i in range(1, len(hand) + 1))
+                limit = 10
             ids = [v.strip() for v in value.split(",") if v.strip()]
-            if not 1 <= len(ids) <= 8:
-                raise ValueError("请给出 1–8 个 ID")
+            if not 1 <= len(ids) <= limit:
+                raise ValueError(f"请给出 1–{limit} 个 ID")
             if key == "card":
                 ids = list(dict.fromkeys(map(self.card_id, ids)))
             items = self.mod.call(f"get_{key}_info", **{key + "_ids": ids})[key + "s"]

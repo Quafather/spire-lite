@@ -1,6 +1,9 @@
 """Offline regression tests. No game, network or third-party packages required."""
 import copy
+import json
+import re
 import unittest
+from pathlib import Path
 from unittest.mock import patch, Mock
 
 import compact
@@ -28,6 +31,10 @@ class FakeMod:
         self.result = "OK"
 
     def call(self, name, **args):
+        if name == "get_card_info":
+            return dict(cards=[dict(id=i, name=i, cost=1, description="造成 3 点伤害。",
+                                    upgraded=dict(name=i + "+", description="造成 5 点伤害。"))
+                               for i in args["card_ids"]])
         if name == "get_game_state":
             if args["include"] == ["status"] and self.status:
                 return self.status.pop(0)
@@ -195,6 +202,134 @@ class Tests(unittest.TestCase):
                       children=[dict(x=1, y=1), dict(x=3, y=1)])]))
         self.assertEqual(compact.info(dict(name="X", cost=1, description="!D!", base_damage=3,
                          upgraded=dict(name="X+", base_damage=5))), "X/1 3 → X+/1 5")
+        self.assertEqual(compact.info(dict(name="收集", cost=-1, description="抽 2 张牌。")), "收集/X 抽2")
+        self.assertEqual(compact.info(dict(name="进阶之灾", cost=-2, description="不能被打出 。")), "进阶之灾/- 不能打")
+
+    def test_short_text(self):
+        self.assertEqual(compact.short_text("造成 5 点伤害。 每当目标敌人受到攻击时，你获得 2 点格挡。 消耗 。"),
+                         "攻5; 目标被攻时,防2; 耗")
+        self.assertEqual(compact.short_text("造成 3 点伤害 3 次。 进入 愤怒 。 将这张牌放入你的抽牌堆。"),
+                         "攻3×3; →怒; 回抽牌堆")
+        self.assertEqual(compact.short_text("获得 4 点格挡。 获得 2 点真言 。"), "防4; 真言2")
+        raw = "造成 5 点伤害。 每当目标敌人受到攻击时，你获得 2 点格挡。 消耗 。"
+        text = compact.info(dict(name="以手拒之", cost=1, description=raw,
+                                 upgraded=dict(name="以手拒之+", cost=1, description=raw.replace("5", "7").replace("2", "3"))))
+        self.assertEqual(text, "以手拒之/1 攻5; 目标被攻时,防2; 耗 → 以手拒之+/1 攻7; 目标被攻时,防3; 耗")
+
+    def test_global_rules(self):
+        cases = {
+            "对所有敌人造成 8 点伤害。 给予所有敌人 2 层 虚弱 。": "群攻8; 群给虚弱2",
+            "抽 2 张牌。 NL 丢弃 1 张牌。": "抽2; 弃1",
+            "如果目标敌人的生命值小于等于 2 点， NL 则将其生命值变为0。": "若目标敌人生命≤2点,其生命→0",
+            "进入 神格 。 NL 在下回合死亡。 NL 消耗 。": "→神; 下回合死亡; 耗",
+            "给予所有敌人 2 层 中毒 和 2 层 虚弱 。": "群给毒2和虚弱2",
+            "将一张 *平安 加入你的手牌。": "平安到手",
+            "造成 3 点伤害X次。": "攻3×X",
+            "造成 4 点伤害两次。": "攻4×2",
+            "获得 2 点 真言 。": "真言2",
+            "对所有敌人造成 4 点伤害，给予1层 易伤 。": "群攻4,易伤1",
+            "每当你转换 姿态 时，获得 2 点 格挡 。": "每换姿时,防2",
+            "随机给予敌人3层 中毒 2 次。": "随机毒3×2",
+            "获得 [R] [R] 。 NL 抽 2 张牌。": "能+2; 抽2",
+            "在你的抽牌堆中加入 3 张随机技能牌。": "3张随机技牌入抽牌堆",
+            "造成 8 点伤害.你获得 5 点格挡。": "攻8; 防5",
+        }
+        for raw, want in cases.items():
+            with self.subTest(raw=raw):
+                self.assertEqual(compact.short_text(raw), want)
+        # 排版空格增减不影响压缩结果（用户关心的“描述词变一点”）
+        for raw in ("获得 4 点 格挡 。", "获得4点格挡。", "获得 4点 格挡。"):
+            self.assertEqual(compact.short_text(raw), "防4")
+        self.assertEqual(compact.describe(dict(description="造成 !D! 点伤害。", base_damage=9)), "攻9")
+        self.assertEqual(compact.describe(dict(description="抽 !M! 张牌。", base_magic_number=2)), "抽2")
+
+    def test_full_corpus(self):
+        path = Path(__file__).with_name("data") / "results" / "cards_zh.json"
+        cards = json.loads(path.read_text(encoding="utf-8"))["cards"]
+        self.assertEqual(len(cards), 370)
+        self.assertEqual(sum(c["character"] == "WATCHER" for c in cards), 75)
+        texts = [c[k] for c in cards for k in ("desc", "desc_up") if c[k]]
+        out = [compact.short_text(t) for t in texts]
+        self.assertEqual(len(texts), 740)
+        self.assertLessEqual(sum(map(len, out)) / sum(map(len, texts)), .43)
+        self.assertLessEqual(max(map(len, out)), 30)
+        leftovers = re.compile(r"获得\s*\d+\s*[点层]|造成\s*\d+\s*点|抽\s*\d+\s*张|丢弃\s*\d|丢弃全手牌|给予|这张牌|你的|耗能(?:变为|降低|减少|增加|就)|保留|回合开始时|回合结束时|对所有敌人")
+        self.assertEqual([s for s in out if leftovers.search(s)], [])
+        # 占位符必须已全部换成真实数值
+        self.assertEqual([c["id"] for c in cards if "!" in c["desc"] or "!" in c["desc_up"]], [])
+        by_name = {c["name"]: c for c in cards}
+        self.assertEqual(compact.short_text(by_name["审判"]["desc"]), "若目标敌人生命≤30点,其生命→0")
+        self.assertEqual(compact.short_text(by_name["审判"]["desc_up"]), "若目标敌人生命≤40点,其生命→0")
+        self.assertEqual(compact.short_text(by_name["以手拒之"]["desc"]), "攻5; 目标被攻时,防2; 耗")
+        self.assertEqual(compact.short_text(by_name["发泄"]["desc"]), "攻3×3; →怒; 回抽牌堆")
+        self.assertEqual(compact.short_text(by_name["结末"]["desc"]), "群攻12; 结束回合")
+
+    def test_corpus_values(self):
+        """抽查数值与游戏内一致（源码 baseXxx + upgradeXxx），且每张卡都有升级后描述。"""
+        path = Path(__file__).with_name("data") / "results" / "cards_zh.json"
+        cards = {c["id"]: c for c in json.loads(path.read_text(encoding="utf-8"))["cards"]}
+        self.assertEqual([k for k, c in cards.items() if not c["desc_up"]], [])
+        want = {
+            # id: (字段, 基础, 升级)
+            "Judgement": ("magic", 30, 40),
+            "Bash": ("damage", 8, 10),
+            "Halt": ("magic", 9, 14),
+            "Halt_blk": ("block", 3, 4),
+            "Wish": ("magic", 25, 30),
+            "Eruption": ("damage", 9, 9),
+            "Tantrum": ("magic", 3, 4),
+            "Searing Blow": ("damage", 12, 16),
+            "Shiv": ("damage", 4, 6),
+            "Genetic Algorithm": ("magic", 2, 3),
+        }
+        for key, (field, base, up) in want.items():
+            c = cards[key.split("_")[0]]["values"]
+            self.assertEqual((c[field], c[field + "_up"]), (base, up), key)
+        self.assertEqual((cards["Eruption"]["cost"], cards["Eruption"]["cost_up"]), (2, 1))
+        self.assertEqual((cards["Body Slam"]["cost"], cards["Body Slam"]["cost_up"]), (1, 0))
+        self.assertIn("小于等于 30 点", cards["Judgement"]["desc"])
+        self.assertIn("小于等于 40 点", cards["Judgement"]["desc_up"])
+        self.assertIn("9 点额外", cards["Halt"]["desc"])
+        self.assertIn("14 点额外", cards["Halt"]["desc_up"])
+        # 升级描述以源码为准：本地化里 8 张陈旧升级文案 + Grand Finale 的 cantUseText + Body Slam 的追加文本都不用
+        self.assertNotIn("洞见+", cards["Pray"]["desc_up"])
+        self.assertIn("60 点", cards["Grand Finale"]["desc_up"])
+        self.assertIn("消耗", cards["Double Energy"]["desc_up"])
+        self.assertEqual(compact.short_text(cards["Body Slam"]["desc_up"]), "攻=当前格挡")
+        self.assertIn("2 点 力量", cards["Rupture"]["desc_up"])
+        self.assertEqual(compact.short_text(cards["Chrysalis"]["desc_up"]), "5张随机技牌入抽牌堆; 其在本场费0; 耗")
+        # 措辞可读性回归（只改措辞，不改语义与数字）
+        self.assertEqual(compact.short_text(cards["ConjureBlade"]["desc_up"]), "X+1张灭除之刃入抽牌堆; 耗")
+        self.assertEqual(compact.short_text(cards["Sadistic Nature"]["desc"]), "每对1名敌人造成负面状态,使其受伤5")
+        self.assertEqual(compact.short_text(cards["Panache"]["desc"]), "本回合每打出5张牌,就群攻10")
+        self.assertEqual(compact.short_text(cards["Panache"]["desc_up"]), "本回合每打出5张牌,就群攻14")
+        self.assertEqual(compact.short_text(cards["Melter"]["desc"]), "清1名敌人格挡; 攻10")
+
+    def test_shop_choice_text(self):
+        self.assertEqual(compact.choice_text("[结末] Cost: 1 ATTACK (81 gold)"), "结末/1攻 81金")
+        self.assertEqual(compact.choice_text("add potion: [瓶装奇迹] 增加 2 张 奇迹 到你的手牌。(48 gold)"),
+                         "药 瓶装奇迹 增加 2 张 奇迹 到你的手牌。48金")
+
+    def test_card_hand_query(self):
+        mock = Mock(return_value={"cards": [{"name": "打击"}]})
+        with patch.object(self.mod, "call", mock):
+            self.assertIn("打击", self.b.detail("card hand"))
+            mock.assert_called_once_with("get_card_info", card_ids=["Strike_R"])
+
+    def test_reward_short(self):
+        g = self.mod.g
+        g.pop("combat_state")
+        g.update(screen_type="CARD_REWARD", room_phase="COMPLETE",
+                 choice_list=["审判", "化拳为空", "研习+"], can_cancel=True,
+                 screen_state=dict(cards=[dict(id="Judgement", name="审判", cost=1),
+                                          dict(id="EmptyFist", name="化拳为空", cost=1),
+                                          dict(id="Study", name="研习+", cost=1)]))
+        text = self.b.run("state", {})[0]
+        self.assertIn("c1 审判/1 攻3", text)
+        self.assertIn("c2 化拳为空/1 攻3", text)
+        self.assertIn("c3 研习+/1 攻5", text)
+        self.assertEqual(self.mod.writes, [])
+        self.assertNotIn("short", self.b.last["screen_state"]["cards"][0])
 
     def test_rpc(self):
         msg = dict(id=1, jsonrpc="2.0", method="tools/list")

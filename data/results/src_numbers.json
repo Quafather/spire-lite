@@ -1,0 +1,3306 @@
+{
+"source": "aeubanks/sts (CFR decompiled, PC v2.3)",
+"count": 375,
+"cards": {
+"Aggregate": {
+"dmg": null,
+"blk": null,
+"mag": 4,
+"mag_up": 3,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"All For One": {
+"dmg": 10,
+"blk": null,
+"mag": null,
+"dmg_up": 14,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 2
+},
+"Amplify": {
+"dmg": null,
+"blk": null,
+"mag": 1,
+"mag_up": 2,
+"upgrade_desc": true,
+"cost": 1,
+"cost_up": 1
+},
+"Auto Shields": {
+"dmg": null,
+"blk": 11,
+"mag": null,
+"blk_up": 15,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Ball Lightning": {
+"dmg": 7,
+"blk": null,
+"mag": 1,
+"dmg_up": 10,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Barrage": {
+"dmg": 4,
+"blk": null,
+"mag": null,
+"dmg_up": 6,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Beam Cell": {
+"dmg": 3,
+"blk": null,
+"mag": 1,
+"dmg_up": 4,
+"mag_up": 2,
+"upgrade_desc": false,
+"cost": 0,
+"cost_up": 0
+},
+"Biased Cognition": {
+"dmg": null,
+"blk": null,
+"mag": 4,
+"mag_up": 5,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Blizzard": {
+"dmg": 0,
+"blk": null,
+"mag": 2,
+"mag_up": 3,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"BootSequence": {
+"dmg": null,
+"blk": 10,
+"mag": null,
+"blk_up": 13,
+"upgrade_desc": false,
+"cost": 0,
+"cost_up": 0
+},
+"Buffer": {
+"dmg": null,
+"blk": null,
+"mag": 1,
+"mag_up": 2,
+"upgrade_desc": true,
+"cost": 2,
+"cost_up": 2
+},
+"Capacitor": {
+"dmg": null,
+"blk": null,
+"mag": 2,
+"mag_up": 3,
+"upgrade_desc": true,
+"cost": 1,
+"cost_up": 1
+},
+"Chaos": {
+"dmg": null,
+"blk": null,
+"mag": 1,
+"mag_up": 2,
+"upgrade_desc": true,
+"cost": 1,
+"cost_up": 1
+},
+"Chill": {
+"dmg": null,
+"blk": null,
+"mag": 1,
+"upgrade_desc": true,
+"cost": 0,
+"cost_up": 0
+},
+"Gash": {
+"dmg": 3,
+"blk": null,
+"mag": 2,
+"dmg_up": 5,
+"upgrade_desc": false,
+"cost": 0,
+"cost_up": 0
+},
+"Cold Snap": {
+"dmg": 6,
+"blk": null,
+"mag": 1,
+"dmg_up": 9,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Compile Driver": {
+"dmg": 7,
+"blk": null,
+"mag": 1,
+"dmg_up": 10,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Conserve Battery": {
+"dmg": null,
+"blk": 7,
+"mag": null,
+"blk_up": 10,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Consume": {
+"dmg": null,
+"blk": null,
+"mag": 2,
+"mag_up": 3,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 2
+},
+"Coolheaded": {
+"dmg": null,
+"blk": null,
+"mag": 1,
+"mag_up": 2,
+"upgrade_desc": true,
+"cost": 1,
+"cost_up": 1
+},
+"Core Surge": {
+"dmg": 11,
+"blk": null,
+"mag": 1,
+"dmg_up": 15,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Creative AI": {
+"dmg": null,
+"blk": null,
+"mag": 1,
+"upgrade_desc": false,
+"cost": 3,
+"cost_up": 2
+},
+"Darkness": {
+"dmg": null,
+"blk": null,
+"mag": 1,
+"upgrade_desc": true,
+"cost": 1,
+"cost_up": 1
+},
+"Defend_B": {
+"dmg": null,
+"blk": 5,
+"mag": null,
+"blk_up": 8,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Defragment": {
+"dmg": null,
+"blk": null,
+"mag": 1,
+"mag_up": 2,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Doom and Gloom": {
+"dmg": 10,
+"blk": null,
+"mag": 1,
+"dmg_up": 14,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 2
+},
+"Double Energy": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 0
+},
+"Dualcast": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 0
+},
+"Echo Form": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": true,
+"cost": 3,
+"cost_up": 3
+},
+"Electrodynamics": {
+"dmg": null,
+"blk": null,
+"mag": 2,
+"mag_up": 3,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 2
+},
+"Undo": {
+"dmg": null,
+"blk": 13,
+"mag": 1,
+"blk_up": 16,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 2
+},
+"Fission": {
+"dmg": null,
+"blk": null,
+"mag": 1,
+"upgrade_desc": true,
+"cost": 0,
+"cost_up": 0
+},
+"Force Field": {
+"dmg": null,
+"blk": 12,
+"mag": null,
+"blk_up": 16,
+"upgrade_desc": false,
+"cost": 4,
+"cost_up": 4
+},
+"FTL": {
+"dmg": 5,
+"blk": null,
+"mag": 3,
+"dmg_up": 6,
+"mag_up": 4,
+"upgrade_desc": false,
+"cost": 0,
+"cost_up": 0
+},
+"Fusion": {
+"dmg": null,
+"blk": null,
+"mag": 1,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 1
+},
+"Genetic Algorithm": {
+"dmg": null,
+"blk": 1,
+"mag": 2,
+"mag_up": 3,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Glacier": {
+"dmg": null,
+"blk": 7,
+"mag": 2,
+"blk_up": 10,
+"upgrade_desc": true,
+"cost": 2,
+"cost_up": 2
+},
+"Go for the Eyes": {
+"dmg": 3,
+"blk": null,
+"mag": 1,
+"dmg_up": 4,
+"mag_up": 2,
+"upgrade_desc": false,
+"cost": 0,
+"cost_up": 0
+},
+"Heatsinks": {
+"dmg": null,
+"blk": null,
+"mag": 1,
+"mag_up": 2,
+"upgrade_desc": true,
+"cost": 1,
+"cost_up": 1
+},
+"Hello World": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": true,
+"cost": 1,
+"cost_up": 1
+},
+"Hologram": {
+"dmg": null,
+"blk": 3,
+"mag": null,
+"blk_up": 5,
+"upgrade_desc": true,
+"cost": 1,
+"cost_up": 1
+},
+"Hyperbeam": {
+"dmg": 26,
+"blk": null,
+"mag": 3,
+"dmg_up": 34,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 2
+},
+"Impulse": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": true,
+"cost": 1,
+"cost_up": 1
+},
+"Leap": {
+"dmg": null,
+"blk": 9,
+"mag": null,
+"blk_up": 12,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Lockon": {
+"dmg": 8,
+"blk": null,
+"mag": 2,
+"dmg_up": 11,
+"mag_up": 3,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Loop": {
+"dmg": null,
+"blk": null,
+"mag": 1,
+"mag_up": 2,
+"upgrade_desc": true,
+"cost": 1,
+"cost_up": 1
+},
+"Machine Learning": {
+"dmg": null,
+"blk": null,
+"mag": 1,
+"upgrade_desc": true,
+"cost": 1,
+"cost_up": 1
+},
+"Melter": {
+"dmg": 10,
+"blk": null,
+"mag": null,
+"dmg_up": 14,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Meteor Strike": {
+"dmg": 24,
+"blk": null,
+"mag": 3,
+"dmg_up": 30,
+"upgrade_desc": false,
+"cost": 5,
+"cost_up": 5
+},
+"Multi-Cast": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": true,
+"cost": -1,
+"cost_up": -1
+},
+"Steam Power": {
+"dmg": null,
+"blk": null,
+"mag": 2,
+"mag_up": 3,
+"upgrade_desc": false,
+"cost": 0,
+"cost_up": 0
+},
+"Rainbow": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": true,
+"cost": 2,
+"cost_up": 2
+},
+"Reboot": {
+"dmg": null,
+"blk": null,
+"mag": 4,
+"mag_up": 6,
+"upgrade_desc": false,
+"cost": 0,
+"cost_up": 0
+},
+"Rebound": {
+"dmg": 9,
+"blk": null,
+"mag": null,
+"dmg_up": 12,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Redo": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 0
+},
+"Recycle": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 0
+},
+"Reinforced Body": {
+"dmg": null,
+"blk": 7,
+"mag": null,
+"blk_up": 9,
+"upgrade_desc": false,
+"cost": -1,
+"cost_up": -1
+},
+"Reprogram": {
+"dmg": null,
+"blk": null,
+"mag": 1,
+"mag_up": 2,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Rip and Tear": {
+"dmg": 7,
+"blk": null,
+"mag": 2,
+"dmg_up": 9,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Scrape": {
+"dmg": 7,
+"blk": null,
+"mag": 4,
+"dmg_up": 10,
+"mag_up": 5,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Seek": {
+"dmg": null,
+"blk": null,
+"mag": 1,
+"mag_up": 2,
+"upgrade_desc": true,
+"cost": 0,
+"cost_up": 0
+},
+"Self Repair": {
+"dmg": null,
+"blk": null,
+"mag": 7,
+"mag_up": 10,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Skim": {
+"dmg": null,
+"blk": null,
+"mag": 3,
+"mag_up": 4,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Stack": {
+"dmg": null,
+"blk": 0,
+"mag": null,
+"blk_up": 3,
+"upgrade_desc": true,
+"cost": 1,
+"cost_up": 1
+},
+"Static Discharge": {
+"dmg": null,
+"blk": null,
+"mag": 1,
+"mag_up": 2,
+"upgrade_desc": true,
+"cost": 1,
+"cost_up": 1
+},
+"Steam": {
+"dmg": null,
+"blk": 6,
+"mag": null,
+"blk_up": 8,
+"upgrade_desc": false,
+"cost": 0,
+"cost_up": 0
+},
+"Storm": {
+"dmg": null,
+"blk": null,
+"mag": 1,
+"upgrade_desc": true,
+"cost": 1,
+"cost_up": 1
+},
+"Streamline": {
+"dmg": 15,
+"blk": null,
+"mag": 1,
+"dmg_up": 20,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 2
+},
+"Strike_B": {
+"dmg": 6,
+"blk": null,
+"mag": null,
+"dmg_up": 9,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Sunder": {
+"dmg": 24,
+"blk": null,
+"mag": null,
+"dmg_up": 32,
+"upgrade_desc": false,
+"cost": 3,
+"cost_up": 3
+},
+"Sweeping Beam": {
+"dmg": 6,
+"blk": null,
+"mag": 1,
+"dmg_up": 9,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Tempest": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": true,
+"cost": -1,
+"cost_up": -1
+},
+"Thunder Strike": {
+"dmg": 7,
+"blk": null,
+"mag": 0,
+"dmg_up": 9,
+"upgrade_desc": false,
+"cost": 3,
+"cost_up": 3
+},
+"Turbo": {
+"dmg": null,
+"blk": null,
+"mag": 2,
+"mag_up": 3,
+"upgrade_desc": true,
+"cost": 0,
+"cost_up": 0
+},
+"White Noise": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 0
+},
+"Zap": {
+"dmg": null,
+"blk": null,
+"mag": 1,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 0
+},
+"Apotheosis": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 1
+},
+"Ghostly": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": true,
+"cost": 1,
+"cost_up": 1
+},
+"Bandage Up": {
+"dmg": null,
+"blk": null,
+"mag": 4,
+"mag_up": 6,
+"upgrade_desc": false,
+"cost": 0,
+"cost_up": 0
+},
+"Bite": {
+"dmg": 7,
+"blk": null,
+"mag": 2,
+"dmg_up": 8,
+"mag_up": 3,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Blind": {
+"dmg": null,
+"blk": null,
+"mag": 2,
+"upgrade_desc": true,
+"cost": 0,
+"cost_up": 0
+},
+"Chrysalis": {
+"dmg": null,
+"blk": null,
+"mag": 3,
+"mag_up": 5,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 2
+},
+"Dark Shackles": {
+"dmg": null,
+"blk": null,
+"mag": 9,
+"mag_up": 15,
+"upgrade_desc": false,
+"cost": 0,
+"cost_up": 0
+},
+"Deep Breath": {
+"dmg": null,
+"blk": null,
+"mag": 1,
+"mag_up": 2,
+"upgrade_desc": true,
+"cost": 0,
+"cost_up": 0
+},
+"Discovery": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": true,
+"cost": 1,
+"cost_up": 1
+},
+"Dramatic Entrance": {
+"dmg": 8,
+"blk": null,
+"mag": null,
+"dmg_up": 12,
+"upgrade_desc": false,
+"cost": 0,
+"cost_up": 0
+},
+"Enlightenment": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": true,
+"cost": 0,
+"cost_up": 0
+},
+"Finesse": {
+"dmg": null,
+"blk": 2,
+"mag": null,
+"blk_up": 4,
+"upgrade_desc": false,
+"cost": 0,
+"cost_up": 0
+},
+"Flash of Steel": {
+"dmg": 3,
+"blk": null,
+"mag": null,
+"dmg_up": 6,
+"upgrade_desc": false,
+"cost": 0,
+"cost_up": 0
+},
+"Forethought": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": true,
+"cost": 0,
+"cost_up": 0
+},
+"Good Instincts": {
+"dmg": null,
+"blk": 6,
+"mag": null,
+"blk_up": 9,
+"upgrade_desc": false,
+"cost": 0,
+"cost_up": 0
+},
+"HandOfGreed": {
+"dmg": 20,
+"blk": null,
+"mag": 20,
+"dmg_up": 25,
+"mag_up": 25,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 2
+},
+"Impatience": {
+"dmg": null,
+"blk": null,
+"mag": 2,
+"mag_up": 3,
+"upgrade_desc": false,
+"cost": 0,
+"cost_up": 0
+},
+"Jack Of All Trades": {
+"dmg": null,
+"blk": null,
+"mag": 1,
+"mag_up": 2,
+"upgrade_desc": true,
+"cost": 0,
+"cost_up": 0
+},
+"J.A.X.": {
+"dmg": null,
+"blk": null,
+"mag": 2,
+"mag_up": 3,
+"upgrade_desc": false,
+"cost": 0,
+"cost_up": 0
+},
+"Madness": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 0
+},
+"Magnetism": {
+"dmg": null,
+"blk": null,
+"mag": 1,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 1
+},
+"Master of Strategy": {
+"dmg": null,
+"blk": null,
+"mag": 3,
+"mag_up": 4,
+"upgrade_desc": false,
+"cost": 0,
+"cost_up": 0
+},
+"Mayhem": {
+"dmg": null,
+"blk": null,
+"mag": 1,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 1
+},
+"Metamorphosis": {
+"dmg": null,
+"blk": null,
+"mag": 3,
+"mag_up": 5,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 2
+},
+"Mind Blast": {
+"dmg": 0,
+"blk": null,
+"mag": null,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 1
+},
+"Panacea": {
+"dmg": null,
+"blk": null,
+"mag": 1,
+"mag_up": 2,
+"upgrade_desc": false,
+"cost": 0,
+"cost_up": 0
+},
+"Panache": {
+"dmg": null,
+"blk": null,
+"mag": 10,
+"mag_up": 14,
+"upgrade_desc": false,
+"cost": 0,
+"cost_up": 0
+},
+"PanicButton": {
+"dmg": null,
+"blk": 30,
+"mag": 2,
+"blk_up": 40,
+"upgrade_desc": false,
+"cost": 0,
+"cost_up": 0
+},
+"Purity": {
+"dmg": null,
+"blk": null,
+"mag": 3,
+"mag_up": 5,
+"upgrade_desc": false,
+"cost": 0,
+"cost_up": 0
+},
+"RitualDagger": {
+"dmg": 15,
+"blk": null,
+"mag": 3,
+"mag_up": 5,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Sadistic Nature": {
+"dmg": null,
+"blk": null,
+"mag": 5,
+"mag_up": 7,
+"upgrade_desc": false,
+"cost": 0,
+"cost_up": 0
+},
+"Secret Technique": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": true,
+"cost": 0,
+"cost_up": 0
+},
+"Secret Weapon": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": true,
+"cost": 0,
+"cost_up": 0
+},
+"Swift Strike": {
+"dmg": 7,
+"blk": null,
+"mag": null,
+"dmg_up": 10,
+"upgrade_desc": false,
+"cost": 0,
+"cost_up": 0
+},
+"The Bomb": {
+"dmg": null,
+"blk": null,
+"mag": 40,
+"mag_up": 50,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 2
+},
+"Thinking Ahead": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": true,
+"cost": 0,
+"cost_up": 0
+},
+"Transmutation": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": true,
+"cost": -1,
+"cost_up": -1
+},
+"Trip": {
+"dmg": null,
+"blk": null,
+"mag": 2,
+"upgrade_desc": true,
+"cost": 0,
+"cost_up": 0
+},
+"Violence": {
+"dmg": null,
+"blk": null,
+"mag": 3,
+"mag_up": 4,
+"upgrade_desc": false,
+"cost": 0,
+"cost_up": 0
+},
+"AscendersBane": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": false,
+"cost": -2,
+"cost_up": -2
+},
+"Clumsy": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": false,
+"cost": -2,
+"cost_up": -2
+},
+"CurseOfTheBell": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": false,
+"cost": -2,
+"cost_up": -2
+},
+"Decay": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": false,
+"cost": -2,
+"cost_up": -2
+},
+"Doubt": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": false,
+"cost": -2,
+"cost_up": -2
+},
+"Injury": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": false,
+"cost": -2,
+"cost_up": -2
+},
+"Necronomicurse": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": false,
+"cost": -2,
+"cost_up": -2
+},
+"Normality": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": false,
+"cost": -2,
+"cost_up": -2
+},
+"Pain": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": false,
+"cost": -2,
+"cost_up": -2
+},
+"Parasite": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": false,
+"cost": -2,
+"cost_up": -2
+},
+"Pride": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Regret": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": false,
+"cost": -2,
+"cost_up": -2
+},
+"Shame": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": false,
+"cost": -2,
+"cost_up": -2
+},
+"Writhe": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": false,
+"cost": -2,
+"cost_up": -2
+},
+"Accuracy": {
+"dmg": null,
+"blk": null,
+"mag": 4,
+"mag_up": 6,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Acrobatics": {
+"dmg": null,
+"blk": null,
+"mag": 3,
+"mag_up": 4,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Adrenaline": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": true,
+"cost": 0,
+"cost_up": 0
+},
+"After Image": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": true,
+"cost": 1,
+"cost_up": 1
+},
+"Venomology": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 0
+},
+"All Out Attack": {
+"dmg": 10,
+"blk": null,
+"mag": null,
+"dmg_up": 14,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"A Thousand Cuts": {
+"dmg": null,
+"blk": null,
+"mag": 1,
+"mag_up": 2,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 2
+},
+"Backflip": {
+"dmg": null,
+"blk": 5,
+"mag": null,
+"blk_up": 8,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Backstab": {
+"dmg": 11,
+"blk": null,
+"mag": null,
+"dmg_up": 15,
+"upgrade_desc": false,
+"cost": 0,
+"cost_up": 0
+},
+"Bane": {
+"dmg": 7,
+"blk": null,
+"mag": null,
+"dmg_up": 10,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Blade Dance": {
+"dmg": null,
+"blk": null,
+"mag": 3,
+"mag_up": 4,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Blur": {
+"dmg": null,
+"blk": 5,
+"mag": null,
+"blk_up": 8,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Bouncing Flask": {
+"dmg": null,
+"blk": null,
+"mag": 3,
+"mag_up": 4,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 2
+},
+"Bullet Time": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": false,
+"cost": 3,
+"cost_up": 2
+},
+"Burst": {
+"dmg": null,
+"blk": null,
+"mag": 1,
+"mag_up": 2,
+"upgrade_desc": true,
+"cost": 1,
+"cost_up": 1
+},
+"Calculated Gamble": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": true,
+"cost": 0,
+"cost_up": 0
+},
+"Caltrops": {
+"dmg": null,
+"blk": null,
+"mag": 3,
+"mag_up": 5,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Catalyst": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": true,
+"cost": 1,
+"cost_up": 1
+},
+"Choke": {
+"dmg": 12,
+"blk": null,
+"mag": 3,
+"mag_up": 5,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 2
+},
+"Cloak And Dagger": {
+"dmg": null,
+"blk": 6,
+"mag": 1,
+"mag_up": 2,
+"upgrade_desc": true,
+"cost": 1,
+"cost_up": 1
+},
+"Concentrate": {
+"dmg": null,
+"blk": null,
+"mag": 3,
+"mag_up": 2,
+"upgrade_desc": false,
+"cost": 0,
+"cost_up": 0
+},
+"Corpse Explosion": {
+"dmg": null,
+"blk": null,
+"mag": 6,
+"mag_up": 9,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 2
+},
+"Crippling Poison": {
+"dmg": null,
+"blk": null,
+"mag": 4,
+"mag_up": 7,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 2
+},
+"Dagger Spray": {
+"dmg": 4,
+"blk": null,
+"mag": null,
+"dmg_up": 6,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Dagger Throw": {
+"dmg": 9,
+"blk": null,
+"mag": null,
+"dmg_up": 12,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Dash": {
+"dmg": 10,
+"blk": 10,
+"mag": null,
+"dmg_up": 13,
+"blk_up": 13,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 2
+},
+"Deadly Poison": {
+"dmg": null,
+"blk": null,
+"mag": 5,
+"mag_up": 7,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Defend_G": {
+"dmg": null,
+"blk": 5,
+"mag": null,
+"blk_up": 8,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Deflect": {
+"dmg": null,
+"blk": 4,
+"mag": null,
+"blk_up": 7,
+"upgrade_desc": false,
+"cost": 0,
+"cost_up": 0
+},
+"Die Die Die": {
+"dmg": 13,
+"blk": null,
+"mag": null,
+"dmg_up": 17,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Distraction": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 0
+},
+"Dodge and Roll": {
+"dmg": null,
+"blk": 4,
+"mag": null,
+"blk_up": 6,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Doppelganger": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": true,
+"cost": -1,
+"cost_up": -1
+},
+"Endless Agony": {
+"dmg": 4,
+"blk": null,
+"mag": null,
+"dmg_up": 6,
+"upgrade_desc": false,
+"cost": 0,
+"cost_up": 0
+},
+"Envenom": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 1
+},
+"Escape Plan": {
+"dmg": null,
+"blk": 3,
+"mag": null,
+"blk_up": 5,
+"upgrade_desc": false,
+"cost": 0,
+"cost_up": 0
+},
+"Eviscerate": {
+"dmg": 7,
+"blk": null,
+"mag": null,
+"dmg_up": 9,
+"upgrade_desc": false,
+"cost": 3,
+"cost_up": 3
+},
+"Expertise": {
+"dmg": null,
+"blk": null,
+"mag": 6,
+"mag_up": 7,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Finisher": {
+"dmg": 6,
+"blk": null,
+"mag": null,
+"dmg_up": 8,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Flechettes": {
+"dmg": 4,
+"blk": null,
+"mag": null,
+"dmg_up": 6,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Flying Knee": {
+"dmg": 8,
+"blk": null,
+"mag": null,
+"dmg_up": 11,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Footwork": {
+"dmg": null,
+"blk": null,
+"mag": 2,
+"mag_up": 3,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Glass Knife": {
+"dmg": 8,
+"blk": null,
+"mag": null,
+"dmg_up": 12,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Grand Finale": {
+"dmg": 50,
+"blk": null,
+"mag": null,
+"dmg_up": 60,
+"upgrade_desc": false,
+"cost": 0,
+"cost_up": 0
+},
+"Heel Hook": {
+"dmg": 5,
+"blk": null,
+"mag": null,
+"dmg_up": 8,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Infinite Blades": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": true,
+"cost": 1,
+"cost_up": 1
+},
+"Leg Sweep": {
+"dmg": null,
+"blk": 11,
+"mag": 2,
+"blk_up": 14,
+"mag_up": 3,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 2
+},
+"Malaise": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": true,
+"cost": -1,
+"cost_up": -1
+},
+"Masterful Stab": {
+"dmg": 12,
+"blk": null,
+"mag": null,
+"dmg_up": 16,
+"upgrade_desc": false,
+"cost": 0,
+"cost_up": 0
+},
+"Neutralize": {
+"dmg": 3,
+"blk": null,
+"mag": 1,
+"dmg_up": 4,
+"mag_up": 2,
+"upgrade_desc": false,
+"cost": 0,
+"cost_up": 0
+},
+"Night Terror": {
+"dmg": null,
+"blk": null,
+"mag": 3,
+"upgrade_desc": false,
+"cost": 3,
+"cost_up": 2
+},
+"Noxious Fumes": {
+"dmg": null,
+"blk": null,
+"mag": 2,
+"mag_up": 3,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Outmaneuver": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": true,
+"cost": 1,
+"cost_up": 1
+},
+"Phantasmal Killer": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 0
+},
+"PiercingWail": {
+"dmg": null,
+"blk": null,
+"mag": 6,
+"mag_up": 8,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Poisoned Stab": {
+"dmg": 6,
+"blk": null,
+"mag": 3,
+"dmg_up": 8,
+"mag_up": 4,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Predator": {
+"dmg": 15,
+"blk": null,
+"mag": null,
+"dmg_up": 20,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 2
+},
+"Prepared": {
+"dmg": null,
+"blk": null,
+"mag": 1,
+"mag_up": 2,
+"upgrade_desc": true,
+"cost": 0,
+"cost_up": 0
+},
+"Quick Slash": {
+"dmg": 8,
+"blk": null,
+"mag": null,
+"dmg_up": 12,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Reflex": {
+"dmg": null,
+"blk": null,
+"mag": 2,
+"mag_up": 3,
+"upgrade_desc": true,
+"cost": -2,
+"cost_up": -2
+},
+"Riddle With Holes": {
+"dmg": 3,
+"blk": null,
+"mag": null,
+"dmg_up": 4,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 2
+},
+"Setup": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 0
+},
+"Skewer": {
+"dmg": 7,
+"blk": null,
+"mag": null,
+"dmg_up": 10,
+"upgrade_desc": false,
+"cost": -1,
+"cost_up": -1
+},
+"Slice": {
+"dmg": 6,
+"blk": null,
+"mag": null,
+"dmg_up": 9,
+"upgrade_desc": false,
+"cost": 0,
+"cost_up": 0
+},
+"Underhanded Strike": {
+"dmg": 12,
+"blk": null,
+"mag": null,
+"dmg_up": 16,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 2
+},
+"Storm of Steel": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": true,
+"cost": 1,
+"cost_up": 1
+},
+"Strike_G": {
+"dmg": 6,
+"blk": null,
+"mag": null,
+"dmg_up": 9,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Sucker Punch": {
+"dmg": 7,
+"blk": null,
+"mag": 1,
+"dmg_up": 9,
+"mag_up": 2,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Survivor": {
+"dmg": null,
+"blk": 8,
+"mag": null,
+"blk_up": 11,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Tactician": {
+"dmg": null,
+"blk": null,
+"mag": 1,
+"mag_up": 2,
+"upgrade_desc": true,
+"cost": -2,
+"cost_up": -2
+},
+"Terror": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 0
+},
+"Tools of the Trade": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 0
+},
+"Unload": {
+"dmg": 14,
+"blk": null,
+"mag": null,
+"dmg_up": 18,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Well Laid Plans": {
+"dmg": null,
+"blk": null,
+"mag": 1,
+"mag_up": 2,
+"upgrade_desc": true,
+"cost": 1,
+"cost_up": 1
+},
+"Wraith Form v2": {
+"dmg": null,
+"blk": null,
+"mag": 2,
+"mag_up": 3,
+"upgrade_desc": false,
+"cost": 3,
+"cost_up": 3
+},
+"BecomeAlmighty": {
+"dmg": null,
+"blk": null,
+"mag": 3,
+"mag_up": 4,
+"upgrade_desc": false,
+"cost": -2,
+"cost_up": -2
+},
+"Calm": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": false,
+"cost": -2,
+"cost_up": -2
+},
+"Wrath": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": false,
+"cost": -2,
+"cost_up": -2
+},
+"FameAndFortune": {
+"dmg": null,
+"blk": null,
+"mag": 25,
+"mag_up": 30,
+"upgrade_desc": false,
+"cost": -2,
+"cost_up": -2
+},
+"LiveForever": {
+"dmg": null,
+"blk": null,
+"mag": 6,
+"mag_up": 8,
+"upgrade_desc": false,
+"cost": -2,
+"cost_up": -2
+},
+"Alpha": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": true,
+"cost": 1,
+"cost_up": 1
+},
+"BattleHymn": {
+"dmg": null,
+"blk": null,
+"mag": 1,
+"upgrade_desc": true,
+"cost": 1,
+"cost_up": 1
+},
+"Blasphemy": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": true,
+"cost": 1,
+"cost_up": 1
+},
+"BowlingBash": {
+"dmg": 7,
+"blk": null,
+"mag": null,
+"dmg_up": 10,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Brilliance": {
+"dmg": 12,
+"blk": null,
+"mag": 0,
+"dmg_up": 16,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"CarveReality": {
+"dmg": 6,
+"blk": null,
+"mag": null,
+"dmg_up": 10,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Collect": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": true,
+"cost": -1,
+"cost_up": -1
+},
+"Conclude": {
+"dmg": 12,
+"blk": null,
+"mag": null,
+"dmg_up": 16,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"ConjureBlade": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": true,
+"cost": -1,
+"cost_up": -1
+},
+"Consecrate": {
+"dmg": 5,
+"blk": null,
+"mag": null,
+"dmg_up": 8,
+"upgrade_desc": false,
+"cost": 0,
+"cost_up": 0
+},
+"Crescendo": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 0
+},
+"CrushJoints": {
+"dmg": 8,
+"blk": null,
+"mag": 1,
+"dmg_up": 10,
+"mag_up": 2,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"CutThroughFate": {
+"dmg": 7,
+"blk": null,
+"mag": 2,
+"dmg_up": 9,
+"mag_up": 3,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"DeceiveReality": {
+"dmg": null,
+"blk": 4,
+"mag": null,
+"blk_up": 7,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Defend_P": {
+"dmg": null,
+"blk": 5,
+"mag": null,
+"blk_up": 8,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"DeusExMachina": {
+"dmg": null,
+"blk": null,
+"mag": 2,
+"mag_up": 3,
+"upgrade_desc": false,
+"cost": -2,
+"cost_up": -2
+},
+"DevaForm": {
+"dmg": null,
+"blk": null,
+"mag": 1,
+"upgrade_desc": true,
+"cost": 3,
+"cost_up": 3
+},
+"Devotion": {
+"dmg": null,
+"blk": null,
+"mag": 2,
+"mag_up": 3,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Discipline": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 1
+},
+"EmptyBody": {
+"dmg": null,
+"blk": 7,
+"mag": null,
+"blk_up": 10,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"EmptyFist": {
+"dmg": 9,
+"blk": null,
+"mag": null,
+"dmg_up": 14,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"EmptyMind": {
+"dmg": null,
+"blk": null,
+"mag": 2,
+"mag_up": 3,
+"upgrade_desc": true,
+"cost": 1,
+"cost_up": 1
+},
+"Eruption": {
+"dmg": 9,
+"blk": null,
+"mag": null,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 1
+},
+"Establishment": {
+"dmg": null,
+"blk": null,
+"mag": 1,
+"upgrade_desc": true,
+"cost": 1,
+"cost_up": 1
+},
+"Evaluate": {
+"dmg": null,
+"blk": 6,
+"mag": null,
+"blk_up": 10,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Fasting2": {
+"dmg": null,
+"blk": null,
+"mag": 3,
+"mag_up": 4,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 2
+},
+"FearNoEvil": {
+"dmg": 8,
+"blk": null,
+"mag": null,
+"dmg_up": 11,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"FlurryOfBlows": {
+"dmg": 4,
+"blk": null,
+"mag": null,
+"dmg_up": 6,
+"upgrade_desc": false,
+"cost": 0,
+"cost_up": 0
+},
+"FlyingSleeves": {
+"dmg": 4,
+"blk": null,
+"mag": null,
+"dmg_up": 6,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"FollowUp": {
+"dmg": 7,
+"blk": null,
+"mag": null,
+"dmg_up": 11,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"ForeignInfluence": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": true,
+"cost": 0,
+"cost_up": 0
+},
+"Wireheading": {
+"dmg": null,
+"blk": null,
+"mag": 3,
+"mag_up": 4,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Halt": {
+"dmg": null,
+"blk": 3,
+"mag": 9,
+"blk_up": 4,
+"upgrade_desc": false,
+"cost": 0,
+"cost_up": 0,
+"mag_up": 14
+},
+"Indignation": {
+"dmg": null,
+"blk": null,
+"mag": 3,
+"mag_up": 5,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"InnerPeace": {
+"dmg": null,
+"blk": null,
+"mag": 3,
+"mag_up": 4,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Judgement": {
+"dmg": null,
+"blk": null,
+"mag": 30,
+"mag_up": 40,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"JustLucky": {
+"dmg": 3,
+"blk": 2,
+"mag": 1,
+"dmg_up": 4,
+"blk_up": 3,
+"mag_up": 2,
+"upgrade_desc": false,
+"cost": 0,
+"cost_up": 0
+},
+"LessonLearned": {
+"dmg": 10,
+"blk": null,
+"mag": null,
+"dmg_up": 13,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 2
+},
+"LikeWater": {
+"dmg": null,
+"blk": null,
+"mag": 5,
+"mag_up": 7,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"MasterReality": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 0
+},
+"Meditate": {
+"dmg": null,
+"blk": null,
+"mag": 1,
+"mag_up": 2,
+"upgrade_desc": true,
+"cost": 1,
+"cost_up": 1
+},
+"MentalFortress": {
+"dmg": null,
+"blk": null,
+"mag": 4,
+"mag_up": 6,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Nirvana": {
+"dmg": null,
+"blk": null,
+"mag": 3,
+"mag_up": 4,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Omniscience": {
+"dmg": null,
+"blk": null,
+"mag": 2,
+"upgrade_desc": false,
+"cost": 4,
+"cost_up": 3
+},
+"Perseverance": {
+"dmg": null,
+"blk": 5,
+"mag": 2,
+"blk_up": 7,
+"mag_up": 3,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Pray": {
+"dmg": null,
+"blk": null,
+"mag": 3,
+"mag_up": 4,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"PathToVictory": {
+"dmg": null,
+"blk": null,
+"mag": 8,
+"mag_up": 11,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Prostrate": {
+"dmg": null,
+"blk": 4,
+"mag": 2,
+"mag_up": 3,
+"upgrade_desc": false,
+"cost": 0,
+"cost_up": 0
+},
+"Protect": {
+"dmg": null,
+"blk": 12,
+"mag": null,
+"blk_up": 16,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 2
+},
+"Ragnarok": {
+"dmg": 5,
+"blk": null,
+"mag": 5,
+"dmg_up": 6,
+"mag_up": 6,
+"upgrade_desc": false,
+"cost": 3,
+"cost_up": 3
+},
+"ReachHeaven": {
+"dmg": 10,
+"blk": null,
+"mag": null,
+"dmg_up": 15,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 2
+},
+"Adaptation": {
+"dmg": null,
+"blk": null,
+"mag": 2,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 0
+},
+"Sanctity": {
+"dmg": null,
+"blk": 6,
+"mag": 2,
+"blk_up": 9,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"SandsOfTime": {
+"dmg": 20,
+"blk": null,
+"mag": null,
+"dmg_up": 26,
+"upgrade_desc": false,
+"cost": 4,
+"cost_up": 4
+},
+"SashWhip": {
+"dmg": 8,
+"blk": null,
+"mag": 1,
+"dmg_up": 10,
+"mag_up": 2,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Scrawl": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 0
+},
+"SignatureMove": {
+"dmg": 30,
+"blk": null,
+"mag": null,
+"dmg_up": 40,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 2
+},
+"Vengeance": {
+"dmg": null,
+"blk": null,
+"mag": 2,
+"mag_up": 3,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"SpiritShield": {
+"dmg": null,
+"blk": null,
+"mag": 3,
+"mag_up": 4,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 2
+},
+"Strike_P": {
+"dmg": 6,
+"blk": null,
+"mag": null,
+"dmg_up": 9,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Study": {
+"dmg": null,
+"blk": null,
+"mag": 1,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 1
+},
+"Swivel": {
+"dmg": null,
+"blk": 8,
+"mag": null,
+"blk_up": 11,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 2
+},
+"TalkToTheHand": {
+"dmg": 5,
+"blk": null,
+"mag": 2,
+"dmg_up": 7,
+"mag_up": 3,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Tantrum": {
+"dmg": 3,
+"blk": null,
+"mag": 3,
+"mag_up": 4,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"ThirdEye": {
+"dmg": null,
+"blk": 7,
+"mag": 3,
+"blk_up": 9,
+"mag_up": 5,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"ClearTheMind": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 0
+},
+"Unraveling": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 1
+},
+"Vault": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": false,
+"cost": 3,
+"cost_up": 2
+},
+"Vigilance": {
+"dmg": null,
+"blk": 8,
+"mag": null,
+"blk_up": 12,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 2
+},
+"Wallop": {
+"dmg": 9,
+"blk": null,
+"mag": null,
+"dmg_up": 12,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 2
+},
+"WaveOfTheHand": {
+"dmg": null,
+"blk": null,
+"mag": 1,
+"mag_up": 2,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Weave": {
+"dmg": 4,
+"blk": null,
+"mag": null,
+"dmg_up": 6,
+"upgrade_desc": false,
+"cost": 0,
+"cost_up": 0
+},
+"WheelKick": {
+"dmg": 15,
+"blk": null,
+"mag": 2,
+"dmg_up": 20,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 2
+},
+"WindmillStrike": {
+"dmg": 7,
+"blk": null,
+"mag": 4,
+"dmg_up": 10,
+"mag_up": 5,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 2
+},
+"Wish": {
+"dmg": 3,
+"blk": 6,
+"mag": 25,
+"dmg_up": 4,
+"blk_up": 8,
+"mag_up": 30,
+"upgrade_desc": false,
+"cost": 3,
+"cost_up": 3
+},
+"Worship": {
+"dmg": null,
+"blk": null,
+"mag": 5,
+"upgrade_desc": true,
+"cost": 2,
+"cost_up": 2
+},
+"WreathOfFlame": {
+"dmg": null,
+"blk": null,
+"mag": 5,
+"mag_up": 8,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Anger": {
+"dmg": 6,
+"blk": null,
+"mag": null,
+"dmg_up": 8,
+"upgrade_desc": false,
+"cost": 0,
+"cost_up": 0
+},
+"Armaments": {
+"dmg": null,
+"blk": 5,
+"mag": null,
+"upgrade_desc": true,
+"cost": 1,
+"cost_up": 1
+},
+"Barricade": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": false,
+"cost": 3,
+"cost_up": 2
+},
+"Bash": {
+"dmg": 8,
+"blk": null,
+"mag": 2,
+"dmg_up": 10,
+"mag_up": 3,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 2
+},
+"Battle Trance": {
+"dmg": null,
+"blk": null,
+"mag": 3,
+"mag_up": 4,
+"upgrade_desc": false,
+"cost": 0,
+"cost_up": 0
+},
+"Berserk": {
+"dmg": null,
+"blk": null,
+"mag": 2,
+"mag_up": 1,
+"upgrade_desc": false,
+"cost": 0,
+"cost_up": 0
+},
+"Blood for Blood": {
+"dmg": 18,
+"blk": null,
+"mag": null,
+"dmg_up": 22,
+"upgrade_desc": false,
+"cost": 4,
+"cost_up": 3
+},
+"Bloodletting": {
+"dmg": null,
+"blk": null,
+"mag": 2,
+"mag_up": 3,
+"upgrade_desc": true,
+"cost": 0,
+"cost_up": 0
+},
+"Bludgeon": {
+"dmg": 32,
+"blk": null,
+"mag": null,
+"dmg_up": 42,
+"upgrade_desc": false,
+"cost": 3,
+"cost_up": 3
+},
+"Body Slam": {
+"dmg": 0,
+"blk": null,
+"mag": null,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 0
+},
+"Brutality": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": true,
+"cost": 0,
+"cost_up": 0
+},
+"Burning Pact": {
+"dmg": null,
+"blk": null,
+"mag": 2,
+"mag_up": 3,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Carnage": {
+"dmg": 20,
+"blk": null,
+"mag": null,
+"dmg_up": 28,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 2
+},
+"Clash": {
+"dmg": 14,
+"blk": null,
+"mag": null,
+"dmg_up": 18,
+"upgrade_desc": false,
+"cost": 0,
+"cost_up": 0
+},
+"Cleave": {
+"dmg": 8,
+"blk": null,
+"mag": null,
+"dmg_up": 11,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Clothesline": {
+"dmg": 12,
+"blk": null,
+"mag": 2,
+"dmg_up": 14,
+"mag_up": 3,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 2
+},
+"Combust": {
+"dmg": null,
+"blk": null,
+"mag": 5,
+"mag_up": 7,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Corruption": {
+"dmg": null,
+"blk": null,
+"mag": 3,
+"upgrade_desc": false,
+"cost": 3,
+"cost_up": 2
+},
+"Dark Embrace": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 1
+},
+"Defend_R": {
+"dmg": null,
+"blk": 5,
+"mag": null,
+"blk_up": 8,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Demon Form": {
+"dmg": null,
+"blk": null,
+"mag": 2,
+"mag_up": 3,
+"upgrade_desc": false,
+"cost": 3,
+"cost_up": 3
+},
+"Disarm": {
+"dmg": null,
+"blk": null,
+"mag": 2,
+"mag_up": 3,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Double Tap": {
+"dmg": null,
+"blk": null,
+"mag": 1,
+"mag_up": 2,
+"upgrade_desc": true,
+"cost": 1,
+"cost_up": 1
+},
+"Dropkick": {
+"dmg": 5,
+"blk": null,
+"mag": null,
+"dmg_up": 8,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Dual Wield": {
+"dmg": null,
+"blk": null,
+"mag": 1,
+"mag_up": 2,
+"upgrade_desc": true,
+"cost": 1,
+"cost_up": 1
+},
+"Entrench": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": true,
+"cost": 2,
+"cost_up": 1
+},
+"Evolve": {
+"dmg": null,
+"blk": null,
+"mag": 1,
+"mag_up": 2,
+"upgrade_desc": true,
+"cost": 1,
+"cost_up": 1
+},
+"Exhume": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 0
+},
+"Feed": {
+"dmg": 10,
+"blk": null,
+"mag": 3,
+"dmg_up": 12,
+"mag_up": 4,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Feel No Pain": {
+"dmg": null,
+"blk": null,
+"mag": 3,
+"mag_up": 4,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Fiend Fire": {
+"dmg": 7,
+"blk": null,
+"mag": null,
+"dmg_up": 10,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 2
+},
+"Fire Breathing": {
+"dmg": null,
+"blk": null,
+"mag": 6,
+"mag_up": 10,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Flame Barrier": {
+"dmg": null,
+"blk": 12,
+"mag": 4,
+"blk_up": 16,
+"mag_up": 6,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 2
+},
+"Flex": {
+"dmg": null,
+"blk": null,
+"mag": 2,
+"mag_up": 4,
+"upgrade_desc": false,
+"cost": 0,
+"cost_up": 0
+},
+"Ghostly Armor": {
+"dmg": null,
+"blk": 10,
+"mag": null,
+"blk_up": 13,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Havoc": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 0
+},
+"Headbutt": {
+"dmg": 9,
+"blk": null,
+"mag": null,
+"dmg_up": 12,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Heavy Blade": {
+"dmg": 14,
+"blk": null,
+"mag": 3,
+"mag_up": 5,
+"upgrade_desc": true,
+"cost": 2,
+"cost_up": 2
+},
+"Hemokinesis": {
+"dmg": 15,
+"blk": null,
+"mag": 2,
+"dmg_up": 20,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Immolate": {
+"dmg": 21,
+"blk": null,
+"mag": null,
+"dmg_up": 28,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 2
+},
+"Impervious": {
+"dmg": null,
+"blk": 30,
+"mag": null,
+"blk_up": 40,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 2
+},
+"Infernal Blade": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 0
+},
+"Inflame": {
+"dmg": null,
+"blk": null,
+"mag": 2,
+"mag_up": 3,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Intimidate": {
+"dmg": null,
+"blk": null,
+"mag": 1,
+"mag_up": 2,
+"upgrade_desc": false,
+"cost": 0,
+"cost_up": 0
+},
+"Iron Wave": {
+"dmg": 5,
+"blk": 5,
+"mag": null,
+"dmg_up": 7,
+"blk_up": 7,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Juggernaut": {
+"dmg": null,
+"blk": null,
+"mag": 5,
+"mag_up": 7,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 2
+},
+"Limit Break": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": true,
+"cost": 1,
+"cost_up": 1
+},
+"Metallicize": {
+"dmg": null,
+"blk": null,
+"mag": 3,
+"mag_up": 4,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Offering": {
+"dmg": null,
+"blk": null,
+"mag": 3,
+"mag_up": 5,
+"upgrade_desc": true,
+"cost": 0,
+"cost_up": 0
+},
+"Perfected Strike": {
+"dmg": 6,
+"blk": null,
+"mag": 2,
+"mag_up": 3,
+"upgrade_desc": true,
+"cost": 2,
+"cost_up": 2
+},
+"Pommel Strike": {
+"dmg": 9,
+"blk": null,
+"mag": 1,
+"dmg_up": 10,
+"mag_up": 2,
+"upgrade_desc": true,
+"cost": 1,
+"cost_up": 1
+},
+"Power Through": {
+"dmg": null,
+"blk": 15,
+"mag": null,
+"blk_up": 20,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Pummel": {
+"dmg": 2,
+"blk": null,
+"mag": 4,
+"mag_up": 5,
+"upgrade_desc": true,
+"cost": 1,
+"cost_up": 1
+},
+"Rage": {
+"dmg": null,
+"blk": null,
+"mag": 3,
+"mag_up": 5,
+"upgrade_desc": false,
+"cost": 0,
+"cost_up": 0
+},
+"Rampage": {
+"dmg": 8,
+"blk": null,
+"mag": 5,
+"mag_up": 8,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Reaper": {
+"dmg": 4,
+"blk": null,
+"mag": null,
+"dmg_up": 5,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 2
+},
+"Reckless Charge": {
+"dmg": 7,
+"blk": null,
+"mag": null,
+"dmg_up": 10,
+"upgrade_desc": false,
+"cost": 0,
+"cost_up": 0
+},
+"Rupture": {
+"dmg": null,
+"blk": null,
+"mag": 1,
+"mag_up": 2,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Searing Blow": {
+"dmg": 12,
+"blk": null,
+"mag": null,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 2,
+"dmg_up": 16
+},
+"Second Wind": {
+"dmg": null,
+"blk": 5,
+"mag": null,
+"blk_up": 7,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Seeing Red": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 0
+},
+"Sentinel": {
+"dmg": null,
+"blk": 5,
+"mag": null,
+"blk_up": 8,
+"upgrade_desc": true,
+"cost": 1,
+"cost_up": 1
+},
+"Sever Soul": {
+"dmg": 16,
+"blk": null,
+"mag": null,
+"dmg_up": 22,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 2
+},
+"Shockwave": {
+"dmg": null,
+"blk": null,
+"mag": 3,
+"mag_up": 5,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 2
+},
+"Shrug It Off": {
+"dmg": null,
+"blk": 8,
+"mag": null,
+"blk_up": 11,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Spot Weakness": {
+"dmg": null,
+"blk": null,
+"mag": 3,
+"mag_up": 4,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Strike_R": {
+"dmg": 6,
+"blk": null,
+"mag": null,
+"dmg_up": 9,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Sword Boomerang": {
+"dmg": 3,
+"blk": null,
+"mag": 3,
+"mag_up": 4,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Thunderclap": {
+"dmg": 4,
+"blk": null,
+"mag": null,
+"dmg_up": 7,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"True Grit": {
+"dmg": null,
+"blk": 7,
+"mag": null,
+"blk_up": 9,
+"upgrade_desc": true,
+"cost": 1,
+"cost_up": 1
+},
+"Twin Strike": {
+"dmg": 5,
+"blk": null,
+"mag": null,
+"dmg_up": 7,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Uppercut": {
+"dmg": 13,
+"blk": null,
+"mag": 1,
+"mag_up": 2,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 2
+},
+"Warcry": {
+"dmg": null,
+"blk": null,
+"mag": 1,
+"mag_up": 2,
+"upgrade_desc": true,
+"cost": 0,
+"cost_up": 0
+},
+"Whirlwind": {
+"dmg": 5,
+"blk": null,
+"mag": null,
+"dmg_up": 8,
+"upgrade_desc": false,
+"cost": -1,
+"cost_up": -1
+},
+"Wild Strike": {
+"dmg": 12,
+"blk": null,
+"mag": null,
+"dmg_up": 17,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Burn": {
+"dmg": null,
+"blk": null,
+"mag": 2,
+"mag_up": 4,
+"upgrade_desc": true,
+"cost": -2,
+"cost_up": -2
+},
+"Dazed": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": false,
+"cost": -2,
+"cost_up": -2
+},
+"Slimed": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Void": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": false,
+"cost": -2,
+"cost_up": -2
+},
+"Wound": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": false,
+"cost": -2,
+"cost_up": -2
+},
+"Beta": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": false,
+"cost": 2,
+"cost_up": 1
+},
+"Expunger": {
+"dmg": 9,
+"blk": null,
+"mag": 1,
+"dmg_up": 15,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Insight": {
+"dmg": null,
+"blk": null,
+"mag": 2,
+"mag_up": 3,
+"upgrade_desc": false,
+"cost": 0,
+"cost_up": 0
+},
+"Miracle": {
+"dmg": null,
+"blk": null,
+"mag": null,
+"upgrade_desc": true,
+"cost": 0,
+"cost_up": 0
+},
+"Omega": {
+"dmg": null,
+"blk": null,
+"mag": 50,
+"mag_up": 60,
+"upgrade_desc": false,
+"cost": 3,
+"cost_up": 3
+},
+"Safety": {
+"dmg": null,
+"blk": 12,
+"mag": null,
+"blk_up": 16,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"Shiv": {
+"dmg": 4,
+"blk": null,
+"mag": null,
+"upgrade_desc": false,
+"cost": 0,
+"cost_up": 0,
+"dmg_up": 6
+},
+"Smite": {
+"dmg": 12,
+"blk": null,
+"mag": null,
+"dmg_up": 16,
+"upgrade_desc": false,
+"cost": 1,
+"cost_up": 1
+},
+"ThroughViolence": {
+"dmg": 20,
+"blk": null,
+"mag": null,
+"dmg_up": 30,
+"upgrade_desc": false,
+"cost": 0,
+"cost_up": 0
+}
+}
+}

@@ -10,6 +10,9 @@ venv/
 .DS_Store
 Thumbs.db
 
+# Unpacked third-party source tree used by data/scripts/extract_source.py
+data/_src/
+
 # Local client configuration, logs and captures
 .env
 .env.*
